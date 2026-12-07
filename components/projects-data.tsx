@@ -58,7 +58,7 @@ export type Project = {
   title: string
   description: string
   tags: readonly string[]
-  site: string
+  site: string // vazio = sem site publicado
   repo: string
   visual: ReactNode
 }
@@ -82,6 +82,10 @@ export const PROJECT_VISUALS: ReactNode[] = [
   <ProjectShot
     key="pere"
     src="/images/projects/pere.png"
+  />,
+  <ProjectShot
+    key="pulsar"
+    src="/images/projects/pulsar.png"
   />,
   <ProjectShot
     key="orbis"

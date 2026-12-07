@@ -98,6 +98,7 @@ export const COPY = {
       openSite: 'Abrir o site do projeto',
       viewCode: 'Ver código',
       viewCodeOf: 'Ver o código no GitHub do projeto',
+      noLiveDemo: 'Sem demo online: roda localmente com Docker (instruções no README).',
       items: [
         {
           title: 'PERE',
@@ -106,6 +107,14 @@ export const COPY = {
           tags: ['ASP.NET Core 10', 'EF Core', 'PostgreSQL', 'Angular 22', 'Tailwind', 'Docker', 'FSRS'],
           site: 'https://pere-estudos.vercel.app',
           repo: 'https://github.com/Brenovnc/PERE',
+        },
+        {
+          title: 'Pulsar Investimentos',
+          description:
+            'Sistema distribuído orientado a eventos sobre Apache Pulsar: avisa cada usuário, na tela em tempo real e por e-mail, quando ações da B3 cruzam um alvo de preço ou formam um padrão. Reescrevi em .NET e Angular um trabalho em grupo da faculdade, e a compactação de tópicos reduziu a releitura ao subir de 24 s para 3,5 s.',
+          tags: ['.NET 10', 'Apache Pulsar', 'SignalR', 'PostgreSQL', 'Angular 22', 'Docker', 'Python'],
+          site: '',
+          repo: 'https://github.com/Brenovnc/pulsar-investimentos-dotnet',
         },
         {
           title: 'Orbis',
@@ -231,6 +240,7 @@ export const COPY = {
       openSite: 'Open the project website',
       viewCode: 'View code',
       viewCodeOf: 'View the project code on GitHub',
+      noLiveDemo: 'No live demo: runs locally with Docker (instructions in the README).',
       items: [
         {
           title: 'PERE',
@@ -239,6 +249,14 @@ export const COPY = {
           tags: ['ASP.NET Core 10', 'EF Core', 'PostgreSQL', 'Angular 22', 'Tailwind', 'Docker', 'FSRS'],
           site: 'https://pere-estudos.vercel.app',
           repo: 'https://github.com/Brenovnc/PERE',
+        },
+        {
+          title: 'Pulsar Investimentos',
+          description:
+            'Event-driven distributed system on Apache Pulsar: it notifies each user, live on screen and by e-mail, when B3 stocks cross a price target or form a pattern. I rewrote a university group project in .NET and Angular, and topic compaction cut the startup replay from 24 s to 3.5 s.',
+          tags: ['.NET 10', 'Apache Pulsar', 'SignalR', 'PostgreSQL', 'Angular 22', 'Docker', 'Python'],
+          site: '',
+          repo: 'https://github.com/Brenovnc/pulsar-investimentos-dotnet',
         },
         {
           title: 'Orbis',

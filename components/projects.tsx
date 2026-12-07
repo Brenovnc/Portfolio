@@ -1,6 +1,6 @@
 'use client'
 
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Terminal } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from './language-provider'
 import { GithubIcon } from './footer'
@@ -20,6 +20,7 @@ function SectionHeading({ tag, title }: { tag: string; title: string }) {
 
 function ProjectCard({ project }: { project: Project }) {
   const { t } = useLanguage()
+  const hasSite = project.site !== ''
 
   return (
     <article className="group relative h-full cursor-pointer rounded-2xl border border-border bg-card p-5 backdrop-blur-sm transition-all hover:-translate-y-0.5 hover:border-accent hover:shadow-lg sm:p-6">
@@ -27,10 +28,10 @@ function ProjectCard({ project }: { project: Project }) {
       <h3 className="mt-6 font-heading text-2xl font-medium text-foreground transition-colors group-hover:text-accent">
         {/* Link "esticado": o ::after cobre o card inteiro e abre o site do projeto */}
         <a
-          href={project.site}
+          href={hasSite ? project.site : project.repo}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`${t.projects.openSite}: ${project.title}`}
+          aria-label={`${hasSite ? t.projects.openSite : t.projects.viewCodeOf}: ${project.title}`}
           className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:ring-2 focus-visible:after:ring-accent"
         >
           {project.title}
@@ -39,6 +40,12 @@ function ProjectCard({ project }: { project: Project }) {
       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
         {project.description}
       </p>
+      {!hasSite && (
+        <p className="mt-3 flex items-start gap-2 text-xs text-muted-foreground/80">
+          <Terminal className="mt-0.5 h-3.5 w-3.5 flex-none text-accent" />
+          {t.projects.noLiveDemo}
+        </p>
+      )}
       <div className="mt-5 flex flex-wrap gap-2">
         {project.tags.map((tag) => (
           <span
