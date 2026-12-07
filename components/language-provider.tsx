@@ -274,19 +274,19 @@ export const COPY = {
       areas: [
         {
           title: 'Front-end',
-          items: ['Angular', 'React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Tailwind CSS', 'D3'],
+          items: ['Angular', 'React', 'TypeScript', 'JavaScript', 'HTML/CSS', 'Tailwind CSS', 'D3', 'Vitest'],
         },
         {
           title: 'Back-end',
-          items: ['C#', '.NET / ASP.NET Core', 'Entity Framework Core', 'Python / FastAPI', 'Node.js', 'xUnit', 'Vitest'],
+          items: ['C#', '.NET / ASP.NET Core', 'Entity Framework Core', 'SignalR', 'Apache Pulsar', 'Python / FastAPI', 'Node.js', 'xUnit'],
         },
         {
           title: 'Databases',
-          items: ['SQL Server', 'PostgreSQL', 'Neon', 'Power BI'],
+          items: ['SQL Server', 'PostgreSQL', 'Power BI'],
         },
         {
           title: 'Other Technologies',
-          items: ['Git & GitHub', 'GitHub Actions', 'Docker', 'Vercel', 'Postman'],
+          items: ['Git & GitHub', 'GitHub Actions', 'Docker', 'Testcontainers', 'Vercel', 'Postman'],
         },
       ],
     },
